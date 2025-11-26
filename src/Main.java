@@ -33,13 +33,13 @@ public class Main {
         int all = 0;
         int n = 1;
         for (; n <= 12; n++) {
-            total = total + total/100;
             total = total + money;
+            total = total + total/100;
             System.out.println("Месяц " + n + " сумма накоплений равна " + total + " рублей");
         }
         int number = 2;
         for (int i = 1; i <= 10; i++) {
-            System.out.println(number + "*" + i + "=" + number * i);
+            System.out.println(number + "*" + i + "= " + number * i);
         }
     }
 }
